@@ -1,7 +1,7 @@
 ---
 name: learn-probe
 description: >-
-  Use this skill during the Probe stage (stage=probe) when starting a new IT topic or diagnosing
+  Use this skill during the Probe stage (stage=probe) when starting a new topic or diagnosing
   the learner's baseline understanding, prerequisites, confidence calibration, and knowledge gaps
   before creating a learning plan.
 ---
